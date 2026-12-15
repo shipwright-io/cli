@@ -1,13 +1,11 @@
 # See the OWNERS docs: https://git.k8s.io/community/contributors/guide/owners.md
 
 approvers:
-- qu1queee
 - SaschaSchwarze0
 - HeavyWombat
 - IrvingMg
 
 reviewers:
-- qu1queee
 - SaschaSchwarze0
 - HeavyWombat
 - rxinui
@@ -21,9 +19,11 @@ emeritus_approvers:
 - sbose78 # 2022-08-15
 - otaviof # 2024-05-24
 - coreydaley # 2024-05-24
+- qu1queee # 2026-12-15
 
 emeritus_reviewers:
 - otaviof # 2024-05-24
 - coreydaley # 2024-05-24
 - ImJasonH
 - hasanawad94 # 2026-08-09
+- qu1queee # 2026-12-15
